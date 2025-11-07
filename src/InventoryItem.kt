@@ -1,6 +1,6 @@
 // OK
 
-class InventoryItem(val product: Product, quantity: Int) {
+class InventoryItem(val product: Product, quantity: Int = 0) {
     var quantity = quantity
         private set
 
@@ -13,6 +13,10 @@ class InventoryItem(val product: Product, quantity: Int) {
     }
 
     fun decreaseQuantity(quantity: Int) {
-        this.quantity -= quantity
+        if (this.quantity >= quantity) {
+            this.quantity -= quantity
+            return
+        }
+        println("you cannot decrease to a negative quantity, there are ${this.quantity} items")
     }
 }
