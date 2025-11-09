@@ -1,4 +1,8 @@
-package inventory_services// OK
+package inventory_services
+
+import kotlin.random.Random
+
+// OK
 
 
 /*
@@ -6,12 +10,18 @@ package inventory_services// OK
 *
 * */
 
-object Inventory {
+data object Inventory {
 
     private val items: MutableMap<Int, InventoryItem> = mutableMapOf()
 
     init {
         println("Creating an inventory...")
+        for(item in Catalog.products){
+            val randomQuantity = Random.nextInt(1, 101)
+            items[item.id] = InventoryItem(item, randomQuantity)
+        }
+
+        println("Items created: $items")
     }
 
     fun getItemById(id: Int): InventoryItem?{

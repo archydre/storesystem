@@ -15,22 +15,15 @@ class Order(
     val totalValue: Double
         get() = items.sumOf {it.subTotal}
 
-    fun add(item: OrderItem) {
+    fun addItem(item: OrderItem) {
         this.items.add(item)
     }
-    fun remove(item: OrderItem) {
+    fun removeItem(item: OrderItem) {
         this.items.remove(item)
     }
 
     fun getItems(): List<OrderItem> {
         return this.items
     }
-
-    fun getCustomer(): Customer {
-        return this.customer
-    }
-
-
-
 
 }

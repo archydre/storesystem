@@ -22,4 +22,8 @@ class InventoryItem(
         }
         println("you cannot decrease to a negative quantity, there are ${this.quantity} items")
     }
+
+    override fun toString(): String {
+        return "InventoryItem(product=$product, quantity=$quantity)"
+    }
 }
