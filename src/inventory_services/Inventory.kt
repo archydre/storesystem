@@ -1,4 +1,6 @@
-// OK
+package inventory_services// OK
+
+
 /*
 * Quem vai passar o Produto para os métodos é classe geral Loja através de um catálogo de produtos, ou seja, um Map<Int, Produto>
 *

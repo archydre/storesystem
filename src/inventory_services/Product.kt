@@ -1,6 +1,10 @@
-// OK
+package inventory_services// OK
 
-class Product(val id: Int, name: String, defaultPrice: Double) {
+class Product(
+    val id: Int,
+    name: String,
+    defaultPrice: Double
+) {
     var price = defaultPrice
         private set
     var name = name

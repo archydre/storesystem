@@ -1,6 +1,9 @@
-// OK
+package inventory_services// OK
 
-class InventoryItem(val product: Product, quantity: Int = 0) {
+class InventoryItem(
+    val product: Product,
+    quantity: Int = 0
+) {
     var quantity = quantity
         private set
 
